@@ -215,7 +215,7 @@
             "url": "https://package-api-c2.ec-cube.net/v43",
             "options": {
                 "http": {
-                    "header": ["X-ECCUBE-KEY: "]
+                    "header": ["X-ECCUBE-KEY: L32h4zD01mvdfEifPy8sHQLCp9W2L5m2UXYMeGzb"]
                 }
             }
         }
